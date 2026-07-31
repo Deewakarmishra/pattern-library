@@ -1,0 +1,44 @@
+# Onboarding flow — the workflow a new signup triggers.
+#
+# Every step id below is quoted to avoid the YAML reserved-word trap
+# (unquoted `on:` / `off:` / `no:` / `yes:` parse as booleans in YAML 1.1).
+# The loader would catch it anyway, but quoting is the seatbelt.
+
+id: user-onboarding
+version: "2026.07.01"
+description: |
+  End-to-end onboarding flow for a new signup: verify email, create
+  workspace, invite teammates, and post a welcome message.
+
+steps:
+  'verify_email':
+    action: send_verification_email
+    inputs:
+      template: welcome_verify
+    retry:
+      max_attempts: 3
+      initial_backoff_seconds: 2.0
+
+  'create_workspace':
+    action: create_workspace
+    depends_on: ['verify_email']
+    inputs:
+      plan: free
+    retry:
+      max_attempts: 2
+
+  'seed_starter_content':
+    action: seed_content
+    depends_on: ['create_workspace']
+    inputs:
+      preset: starter_kit
+    on_error: continue
+
+  'invite_teammates':
+    action: send_invites
+    depends_on: ['create_workspace']
+    on_error: continue
+
+  'welcome_message':
+    action: post_welcome
+    depends_on: ['seed_starter_content', 'invite_teammates']

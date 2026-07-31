@@ -1,0 +1,27 @@
+# Local Postgres for the SCD-2 example. Boots on a non-default port
+# so it doesn't collide with anything already on 5432.
+#
+# Usage:
+#   docker compose -f example/docker-compose.yml up -d
+#   python example/run.py
+#   docker compose -f example/docker-compose.yml down -v
+#
+# The container is deliberately ephemeral — every `up` starts fresh.
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: scd2-example-postgres
+    environment:
+      POSTGRES_USER: scd2
+      POSTGRES_PASSWORD: scd2
+      POSTGRES_DB: scd2
+    ports:
+      - "55432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U scd2 -d scd2"]
+      interval: 2s
+      timeout: 5s
+      retries: 20
+    tmpfs:
+      - /var/lib/postgresql/data

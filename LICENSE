@@ -1,0 +1,140 @@
+ACILOX PATTERN LIBRARY — COMMERCIAL LICENSE
+Version 1.0, effective 2026-07-01
+Copyright (c) 2026 Acilox Labs
+
+This is a per-buyer commercial license for the Acilox Pattern Library
+("the Library"). By purchasing, downloading, or using the Library or
+any of its constituent patterns, you agree to the terms below.
+
+===========================================================================
+1. DEFINITIONS
+===========================================================================
+
+"Library" means the Acilox Pattern Library software product, including
+all source code, documentation, tests, examples, and Architectural
+Decision Records ("ADRs") distributed under this license.
+
+"Buyer" means the individual or legal entity that paid the license fee
+to Acilox Labs for the Library. If the payment was made from an
+organization account or was reimbursed by an employer as a business
+expense, "Buyer" refers to that organization.
+
+"Buyer's Company" means the legal entity that employs, contracts with,
+or otherwise economically owns the work of the Buyer, at the time of
+the Buyer's use of the Library. If the Buyer is an individual not
+currently employed, "Buyer's Company" means solely the Buyer.
+
+"Internal Product" means any software system, service, or tool that is
+(a) developed by employees or contractors of Buyer's Company, and
+(b) either used exclusively inside Buyer's Company OR distributed to
+end users as part of a broader product where the Library represents a
+non-primary component.
+
+===========================================================================
+2. GRANT OF LICENSE
+===========================================================================
+
+Subject to the Restrictions in Section 3, Acilox Labs grants Buyer a
+perpetual, worldwide, non-exclusive, non-transferable, royalty-free
+license to:
+
+(a) Use the Library for any lawful purpose, including in commercial
+    products, within Buyer's Company;
+
+(b) Modify the Library and combine it with other software;
+
+(c) Distribute modified or unmodified portions of the Library as part
+    of an Internal Product, provided that the Library does not
+    constitute the primary value of that product;
+
+(d) Share the Library with any current employee, contractor, or agent
+    of Buyer's Company for the purpose of collaborating on Internal
+    Products.
+
+===========================================================================
+3. RESTRICTIONS
+===========================================================================
+
+Buyer MAY NOT:
+
+(a) Redistribute the Library, or any substantial subset of it, as a
+    standalone product, whether free or paid, whether open-source or
+    proprietary. "Substantial subset" means, at Acilox Labs' reasonable
+    discretion, more than one complete pattern (a folder under
+    patterns/) verbatim or with only cosmetic modifications.
+
+(b) Sell, license, or otherwise commercialize the Library or any
+    pattern derived from it as a standalone product, including but not
+    limited to: reselling the Library, publishing patterns as a paid
+    course, or shipping a training data set that includes verbatim
+    Library content.
+
+(c) Represent to a client or customer that Buyer authored the Library
+    or its patterns. Attribution to Acilox Labs in an internal
+    reference (e.g. a code comment or ADR reference) is welcomed but
+    not required for Internal Product use.
+
+(d) Sublicense the Library to any party outside Buyer's Company.
+
+(e) Remove, alter, or obscure any copyright, trademark, or license
+    notice included in the Library.
+
+===========================================================================
+4. UPDATES AND SUPPORT
+===========================================================================
+
+Buyer is entitled to all future updates to the Library at no
+additional charge. Updates will be distributed via the same channel
+used for the initial purchase.
+
+Support (via email at labs@acilox.com) is provided on a best-effort
+basis for 90 days from the date of purchase. Buyer of the
+"Complete Library + 30-min code review" tier is additionally entitled
+to one 30-minute video call with the Library author for the purpose
+of reviewing Buyer's adaptation of a specific pattern.
+
+===========================================================================
+5. WARRANTY DISCLAIMER
+===========================================================================
+
+THE LIBRARY IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NON-INFRINGEMENT. IN NO EVENT SHALL ACILOX LABS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+LIBRARY OR THE USE OR OTHER DEALINGS IN THE LIBRARY.
+
+===========================================================================
+6. TERMINATION
+===========================================================================
+
+This license terminates automatically upon material breach of Section
+3 (Restrictions) that is not cured within 30 days of written notice
+from Acilox Labs. Upon termination, Buyer must cease all use of the
+Library and destroy all copies in Buyer's possession, except for
+copies embedded in already-shipped Internal Products, which may
+remain in place but may not be modified or extended after
+termination.
+
+Sections 3, 5, and 6 survive termination.
+
+===========================================================================
+7. GOVERNING LAW
+===========================================================================
+
+This license is governed by the laws of India, without regard to its
+conflicts-of-law principles.
+
+===========================================================================
+8. CONTACT
+===========================================================================
+
+For questions about this license, including any request for a
+non-standard use (e.g. inclusion in an open-source project), contact:
+
+    Acilox Labs
+    labs@acilox.com
+
+Written permission from Acilox Labs is required to override any
+restriction in Section 3.

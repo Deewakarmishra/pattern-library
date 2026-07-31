@@ -1,0 +1,138 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pure-python-patterns:
+    name: pytest pro/${{ matrix.pattern }} (pure Python)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        pattern:
+          - 09-vat-engine
+          - 10-yaml-workflow-dsl
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install pattern deps
+        working-directory: patterns-pro/${{ matrix.pattern }}
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run tests
+        working-directory: patterns-pro/${{ matrix.pattern }}
+        env:
+          PYTHONPATH: .
+        run: pytest tests/ -v
+
+  postgres-patterns:
+    name: pytest pro/${{ matrix.pattern }} (Postgres ${{ matrix.postgres }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - pattern: 01-scd2-merge
+            postgres: "15"
+            db_user: scd2
+            db_pass: scd2
+            db_name: scd2
+            env_var: PATTERN01_DB_URL
+          - pattern: 04-transactional-outbox
+            postgres: "15"
+            db_user: outbox
+            db_pass: outbox
+            db_name: outbox
+            env_var: PATTERN04_DB_URL
+    services:
+      postgres:
+        image: postgres:${{ matrix.postgres }}
+        env:
+          POSTGRES_USER: ${{ matrix.db_user }}
+          POSTGRES_PASSWORD: ${{ matrix.db_pass }}
+          POSTGRES_DB: ${{ matrix.db_name }}
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U ${{ matrix.db_user }}"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pattern deps
+        working-directory: patterns-pro/${{ matrix.pattern }}
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run tests
+        working-directory: patterns-pro/${{ matrix.pattern }}
+        env:
+          PYTHONPATH: .
+        run: |
+          export ${{ matrix.env_var }}="postgresql+psycopg://${{ matrix.db_user }}:${{ matrix.db_pass }}@localhost:5432/${{ matrix.db_name }}"
+          pytest tests/ -v
+
+  team-toolkit:
+    name: pytest team-toolkit (pure Python)
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Check if team-toolkit has tests yet
+        id: has_tests
+        run: |
+          if [ -d team-toolkit/tests ] && [ -f team-toolkit/requirements.txt ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "team-toolkit not populated yet — skipping"
+          fi
+      - name: Install team-toolkit deps
+        if: steps.has_tests.outputs.run == 'true'
+        working-directory: team-toolkit
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run team-toolkit tests
+        if: steps.has_tests.outputs.run == 'true'
+        working-directory: team-toolkit
+        env:
+          PYTHONPATH: .
+        run: pytest tests/ -v
+
+  bundle-check:
+    name: bundle.sh produces all three tier archives
+    runs-on: ubuntu-latest
+    needs: [pure-python-patterns, postgres-patterns]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bundle all tiers
+        run: ./scripts/bundle.sh 2.0.0-ci --tier all
+      - name: Verify tier archives exist
+        run: |
+          for tier in learn pro team; do
+            f="dist/pattern-library-${tier}-2.0.0-ci.zip"
+            if [ ! -f "$f" ]; then
+              echo "error: missing $f" >&2
+              exit 1
+            fi
+            echo "  ok: $f ($(du -h "$f" | cut -f1))"
+          done
