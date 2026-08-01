@@ -117,7 +117,7 @@ bundle_tier() {
 
     # Stamp version + tier into the archive itself.
     cat > "${staging}/VERSION" <<EOF
-Acilox Pattern Library
+Pattern Library
 Tier:    ${tier_name}
 Version: ${VERSION}
 Built:   $(date -u +"%Y-%m-%dT%H:%M:%SZ")

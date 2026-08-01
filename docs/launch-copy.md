@@ -8,7 +8,7 @@ Pre-written for launch day. Nothing here is aspirational — every claim is defe
 - Every claim traces to code you can point at.
 - Show HN and Reddit posts DO NOT solicit "just check this out" — they lead with a real technical claim and expect discussion.
 - Prices are one-time or annual. Not month/user pricing.
-- No mention of Tend, Acilox Studio, or any other brand — Labs stands on its own.
+- No mention of Tend, Deewakar Mishra Studio, or any other brand — Labs stands on its own.
 
 ---
 
@@ -20,7 +20,7 @@ Pre-written for launch day. Nothing here is aspirational — every claim is defe
 
 **Body:**
 
-I've been building open-source data engineering reference projects for the past couple of years — invoice-intelligence-hub, healthcare-data-integration, multi-source-finance-etl, and 6 others, all under acilox on GitHub. Each one solves a specific vertical problem end-to-end (VAT compliance, FHIR + EDI ingestion, warehouse loading with SCD-2, etc.) and is MIT-licensed.
+I've been building open-source data engineering reference projects for the past couple of years — invoice-intelligence-hub, healthcare-data-integration, multi-source-finance-etl, and 6 others, all under deewakar on GitHub. Each one solves a specific vertical problem end-to-end (VAT compliance, FHIR + EDI ingestion, warehouse loading with SCD-2, etc.) and is MIT-licensed.
 
 The projects have gotten decent traction as reference material, but every time I look at other people's data pipelines I see the same 5-10 patterns getting re-derived from scratch, usually with the same 2-3 correctness bugs that took me two rewrites each to fix.
 
@@ -35,7 +35,7 @@ Four shipped in v1.0:
 
 Eight more patterns coming through Q3 2026, delivered as free lifetime updates (Kimball star + DAG factory, Lambda-arch reconciler, HITL claim, webhook HMAC, cross-cloud connector, FHIR MPI matching, evidence-first PDF extraction, HIPAA Safe-Harbor masker).
 
-Commercially licensed, not MIT — $79 one-time, lifetime updates, unlimited use inside your company. If you want the reference implementations of the source projects, those stay MIT and public on the acilox GitHub org.
+Commercially licensed, not MIT — $79 one-time, lifetime updates, unlimited use inside your company. If you want the reference implementations of the source projects, those stay MIT and public on the deewakar GitHub org.
 
 The pitch is: a senior data engineer's time is worth $100/hr floor. If one of these patterns saves you two hours the first time you land it, the whole library paid for itself.
 
@@ -48,7 +48,7 @@ Feedback wanted, especially: (a) which of the 8 planned patterns you'd want firs
 Save as a draft, post as your own first reply if the thread activates so newcomers see the answers immediately.
 
 **Q: "Why not just open-source everything?"**
-The reference implementations *are* open-source and free — they're the 9 portfolio repos on the acilox org, MIT-licensed. What you buy is the distilled version: smaller, more opinionated, with the ADR calling out the failure modes, and structured so you can drop `src/` into your codebase without reading anything else. If you'd rather read the full portfolio repo and extract the pattern yourself, do that — it's free.
+The reference implementations *are* open-source and free — they're the 9 portfolio repos on the deewakar org, MIT-licensed. What you buy is the distilled version: smaller, more opinionated, with the ADR calling out the failure modes, and structured so you can drop `src/` into your codebase without reading anything else. If you'd rather read the full portfolio repo and extract the pattern yourself, do that — it's free.
 
 **Q: "$79 for 12 patterns?"**
 Yes — 4 patterns shipped in v1.0 today, 8 more shipping through Q3 2026 to every v1.0 buyer as free lifetime updates. One-time, lifetime updates, unlimited use across your whole company. The pricing assumes one buyer per team, not per seat. If your team lands even one pattern successfully, the library paid for itself many times over.
@@ -78,7 +78,7 @@ Pattern 09 (VAT engine) is small enough and self-contained enough that you can r
 
 **Body:**
 
-Long-time lurker, first-time seller. I've been building reference data engineering projects for a while — the acilox GitHub org has 9 MIT-licensed end-to-end pipelines covering VAT compliance, healthcare (FHIR + EDI), warehouse loading, real-time analytics, and a few more. Reasonably well-received as reading material.
+Long-time lurker, first-time seller. I've been building reference data engineering projects for a while — the deewakar GitHub org has 9 MIT-licensed end-to-end pipelines covering VAT compliance, healthcare (FHIR + EDI), warehouse loading, real-time analytics, and a few more. Reasonably well-received as reading material.
 
 I noticed that people who fork the repos usually only need one pattern out of them, and that the same handful of patterns get re-derived in every job I've seen. So I pulled them out as standalone drop-in templates. Four shipped in v1.0, eight more coming as free lifetime updates through Q3 2026:
 
@@ -123,7 +123,7 @@ Four shipped in v1.0:
 
 One-time $79, lifetime updates, unlimited internal use inside your company. Eight more patterns shipping through Q3 2026 as free updates to v1.0 buyers — replies welcome on which one you'd want first.
 
-Full catalog + pricing: acilox.com/labs/pattern-library
+Full catalog + pricing: deewakarmishra.github.io/labs/pattern-library
 
 ---
 
@@ -144,16 +144,16 @@ Pattern 9: Country VAT rules engine in YAML. Includes the "Norway problem" fix �
 **5/**
 Pattern 10: YAML workflow DSL. Same reserved-word-trap defense on step ids. Load-time cycle detection with named cycles. Injectable Clock so retry-backoff is provably tested without wall-clock sleep. 8 more patterns coming as free lifetime updates.
 
-acilox.com/labs/pattern-library
+deewakarmishra.github.io/labs/pattern-library
 
 ---
 
 ## What NOT to post
 
-- **Do not post a "coming soon" landing page.** The Labs plan explicitly says "build first → ship live → THEN launch." Post only when Polar checkout works AND at least 3 patterns are shipped AND `acilox.com/labs/pattern-library` has a product card that goes to Polar. Anything less is a waitlist, and we don't do waitlists.
+- **Do not post a "coming soon" landing page.** The Labs plan explicitly says "build first → ship live → THEN launch." Post only when Polar checkout works AND at least 3 patterns are shipped AND `deewakarmishra.github.io/labs/pattern-library` has a product card that goes to Polar. Anything less is a waitlist, and we don't do waitlists.
 - **Do not cross-post to r/programming or r/webdev.** Too generic; noise-to-signal is bad. Stay in the vertical: r/dataengineering, r/SQL, r/PostgreSQL, r/Python.
 - **Do not use emojis.** House rule, applies here.
-- **Do not mention other Acilox properties (Tend, Studio, Source, Reads).** Pattern Library must sell on its own merit; folded into a brand family it becomes forgettable.
+- **Do not mention other Deewakar Mishra properties (Tend, Studio, Source, Reads).** Pattern Library must sell on its own merit; folded into a brand family it becomes forgettable.
 - **Do not respond to "why not free?" with a defensive answer.** The answer is "the reference implementations are free — you can absolutely build this yourself from the 9 portfolio repos. $79 is for the distilled, tested, documented version. Not everyone wants to spend the afternoon."
 - **Do not solicit ratings, reviews, or 'please share.'** Signal indie amateurism.
 
@@ -167,7 +167,7 @@ acilox.com/labs/pattern-library
 
 **When someone says "this should be open source"**
 
-> Half of it is — the 9 reference implementations on the acilox GitHub org are MIT-licensed and cover all these patterns end-to-end. What you buy here is the distilled version with the tradeoff documentation. Both options exist deliberately.
+> Half of it is — the 9 reference implementations on the deewakar GitHub org are MIT-licensed and cover all these patterns end-to-end. What you buy here is the distilled version with the tradeoff documentation. Both options exist deliberately.
 
 **When someone reports a bug in a pattern**
 
@@ -204,11 +204,11 @@ acilox.com/labs/pattern-library
 Do NOT post any of the above until:
 
 - [x] At least 3 patterns are shipped at quality bar (README, ADR, tests). Currently: 4 (SCD-2, Outbox, VAT engine, Workflow DSL) with 61 tests all passing against real Postgres + pure Python.
-- [ ] `acilox/pattern-library` GitHub repo is created and pushed (currently: local-only).
+- [ ] `deewakar/pattern-library` GitHub repo is created and pushed (currently: local-only).
 - [ ] CI green on GitHub Actions for at least one PR before launch (patterns 01+04 against services-Postgres, 09+10 pure-Python matrix).
 - [ ] Polar product is created with the $79 tier + optional $149 code-review tier.
 - [ ] `pattern-library-v1.zip` bundling script tested — `scripts/bundle.sh` produces a clean archive suitable for the Polar digital-product download.
-- [ ] `acilox.com/labs/pattern-library` product card is live and points to Polar checkout URL.
+- [ ] `deewakarmishra.github.io/labs/pattern-library` product card is live and points to Polar checkout URL.
 - [ ] A test purchase using a Polar sandbox key succeeds end-to-end (checkout → downloadable zip → license text delivered).
 - [ ] Pricing anchor tested: is `$79` still the right number given competitor context you find at post-time? Adjust up to $99 if the market has moved.
 

@@ -1,4 +1,4 @@
-# Acilox Pattern Library — Production Data Pipelines
+# Pattern Library — Production Data Pipelines
 
 > Production-grade data-pipeline patterns, extracted from nine
 > shipped systems, refactored as drop-in starter templates with the
@@ -70,8 +70,7 @@ Every shipped pattern is:
   cloud credentials required to verify the pattern works.
 - **Extracted from real production systems**, not synthetic
   examples. The ADR points to the shipped system it came from,
-  including the incidents that shaped it. Some of those incidents
-  are described in [portfolio_projects memory](../../.claude/projects/-Users-dkumar191-Documents-Custom-Projects-portfolio/memory/portfolio_projects.md).
+  including the incidents that shaped it.
 
 ---
 
@@ -149,7 +148,7 @@ after v1.0 ships to v1.0 buyers at no additional charge. The price
 may increase as the library grows; v1.0 buyers are locked at $79 for
 the full v1.x library.
 
-Buy at [acilox.com/labs/pattern-library](https://acilox.com/labs/pattern-library).
+Buy at [deewakarmishra.github.io/labs/pattern-library](https://deewakarmishra.github.io/labs/pattern-library).
 
 ---
 
@@ -177,7 +176,7 @@ product.**
 ## Why this exists — the honest version
 
 I spent the last two years shipping data pipelines across nine
-production systems (see [Acilox Source](https://github.com/Deewakarmishra)
+production systems (see [Source](https://github.com/Deewakarmishra)
 for the full portfolio). Every time I started a new project, I
 found myself doing the same seven or eight things: extract-load
 pattern, SCD-2 dimension load, outbox for exactly-once,
@@ -208,14 +207,14 @@ If it saves you one afternoon of googling, it's paid for itself.
 
 **Q: Is this MIT / open source?**
 No. It's a paid product with a commercial license. The
-[Acilox Source portfolio](https://github.com/Deewakarmishra) is the MIT-
+[Source portfolio](https://github.com/Deewakarmishra) is the MIT-
 licensed reference implementations from which these patterns are
 extracted; those repos are freely available and always will be. The
 Pattern Library is the *distilled drop-in template* form of those
 patterns, with the ADRs and the "here's how to defend this in a
 code review" documentation that the reference repos don't provide.
 
-**Q: How is this different from just reading the Acilox Source
+**Q: How is this different from just reading the Source
 repos?**
 Source shows the pattern *embedded in a real system* (~2000-5000
 lines each, with framework decisions, test scaffolding, and CLI
@@ -235,20 +234,20 @@ Library ever disappears from the internet, your working code
 doesn't stop working.
 
 **Q: I found a bug / want a new pattern. Can I contribute?**
-Email `labs@acilox.com`. Bug fixes are always welcome and buyers
+Email `labs@deewakarmishra.github.io`. Bug fixes are always welcome and buyers
 get lifetime updates. New patterns are chosen by demand — if two
 buyers ask for the same thing, it goes on the roadmap.
 
 **Q: I want to use one pattern in an open-source project I
 maintain. Can I?**
-Email `labs@acilox.com` — case-by-case. Generally yes for small
+Email `labs@deewakarmishra.github.io` — case-by-case. Generally yes for small
 components; no for "I want to re-license the whole library as MIT."
 
 ---
 
 ## Contact
 
-- Buy: [acilox.com/labs/pattern-library](https://acilox.com/labs/pattern-library)
-- Support: `labs@acilox.com`
+- Buy: [deewakarmishra.github.io/labs/pattern-library](https://deewakarmishra.github.io/labs/pattern-library)
+- Support: `labs@deewakarmishra.github.io`
 - Source portfolio (MIT): [github.com/Deewakarmishra](https://github.com/Deewakarmishra)
-- Deep-dive on individual case studies: [acilox.com](https://acilox.com)
+- Deep-dive on individual case studies: [deewakarmishra.github.io](https://deewakarmishra.github.io)

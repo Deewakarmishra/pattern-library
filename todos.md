@@ -17,7 +17,7 @@ bloat cut.
 ## Locked decisions (revised)
 
 - **Zero additional infra cost.** Every new feature ships as content in
-  the zip, a static asset on `acilox.com/labs`, or a pure-Python CLI.
+  the zip, a static asset on `deewakarmishra.github.io/labs`, or a pure-Python CLI.
   No servers, no databases, no hosted anything.
 - **All pricing ≤ $99.** No founding/regular split. Flat pricing per
   tier is cleaner for a first launch.
@@ -33,7 +33,7 @@ bloat cut.
   to build.
 - **SEO deferred to post-launch.** Free-content SEO surface is
   captured in the "Deferred" section, not the execution path.
-- **Marketing surface stays `acilox.com/labs/pattern-library`.**
+- **Marketing surface stays `deewakarmishra.github.io/labs/pattern-library`.**
   Source repos untouched. No paid ads.
 
 ---
@@ -98,7 +98,7 @@ still to ship.
 ### 0.3 Documentation rendering
 
 - [ ] Set up MkDocs Material (free, static) to render docs as a
-      website. Deploy to `acilox.com/labs/pattern-library/docs/` via
+      website. Deploy to `deewakarmishra.github.io/labs/pattern-library/docs/` via
       GitHub Pages or Cloudflare Pages.
 - [ ] Free-tier content (glossary, decision tree, one full sample
       pattern) is publicly readable. Paid content lives in the zip
@@ -148,7 +148,7 @@ their next interview.
 
 ### 1.4 Learn-tier landing page & Polar product
 
-- [ ] Product card at `acilox.com/labs/pattern-library-learn`
+- [ ] Product card at `deewakarmishra.github.io/labs/pattern-library-learn`
 - [ ] Copy angle: "Learn the 12 data pipeline patterns senior
       engineers derive at every job. Interview-ready in a weekend."
 - [ ] Free preview: full pattern-01 tutorial publicly viewable — the
@@ -325,7 +325,7 @@ Same effort as v1, three products instead of one.
 - [ ] Post-purchase email (Buttondown-triggered): pattern-of-the-week
       digest, upsells next tier at day 14 and day 45.
 
-### 5.3 acilox.com/labs product cards
+### 5.3 deewakarmishra.github.io/labs product cards
 
 - [ ] Three separate product cards. Each with hero, feature list,
       FAQ, checkout button.

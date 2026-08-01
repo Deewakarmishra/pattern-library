@@ -208,7 +208,7 @@ Extracted from `healthcare-data-integration/src/hdi/safe_harbor/`.
 5. **Adapt using the "How to adapt it to your system" checklist**
    at the bottom of the pattern README.
 
-If a pattern doesn't fit your system, email `labs@acilox.com` —
+If a pattern doesn't fit your system, email `labs@deewakarmishra.github.io` —
 sometimes the answer is "here's the adaptation for your case,"
 sometimes it's "you don't want that pattern, you want this other
 one," sometimes it's "you're right, we should add a new pattern."

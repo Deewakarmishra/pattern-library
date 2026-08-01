@@ -8,7 +8,7 @@ Live status → [AGENTS.md § Status snapshot](AGENTS.md).
 ## v1.0 — 12 patterns (launch train)
 
 The launch product. Twelve patterns, all extracted from shipped
-Acilox Source portfolio systems. Each pattern is a self-contained
+Source portfolio systems. Each pattern is a self-contained
 folder under `patterns-pro/`, following the shape documented in
 [AGENTS.md § Architecture](AGENTS.md).
 
@@ -93,7 +93,7 @@ packs don't ship — the market isn't there.
   the value here is that patterns don't force framework decisions
   on you.
 - **A hosted service.** No "run your pattern on our infrastructure"
-  offering. Violates the [locked no-hosted-SaaS constraint](../../.claude/projects/-Users-dkumar191-Documents-Custom-Projects-portfolio/memory/acilox_labs_plan.md).
+  offering. Violates the locked no-hosted-SaaS constraint.
   Also: it defeats the whole point of buyers owning their code.
 - **Video course version.** The value is the code + ADR + tradeoff
   writeup. A video-only version would be a lower-fidelity, higher-
@@ -114,7 +114,7 @@ If a buyer requests a new pattern, apply this filter in order:
 1. **Do we already have a pattern that solves 80% of the problem?**
    If yes — improve that pattern's README with a "how to adapt for
    the buyer's case" section. Don't add a new pattern.
-2. **Is this a pattern I've shipped in production in the Acilox
+2. **Is this a pattern I've shipped in production in the Deewakar Mishra
    Source portfolio?** If no — decline. The Pattern Library sells
    on "extracted from real systems," and inventing a new pattern
    from scratch violates that thesis.
